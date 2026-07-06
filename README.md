@@ -72,7 +72,7 @@ GOOGLE_CLIENT_ID=TU_CLIENT_ID_DE_GOOGLE
 GOOGLE_CLIENT_SECRET=TU_SECRET_DE_GOOGLE
 
 # JSON Web Tokens
-JWT_SECRET=una_llave_secreta_muy_segura_para_el_examen
+JWT_SECRET=llave_secreta
 JWT_EXPIRATION=1h
 ```
 
