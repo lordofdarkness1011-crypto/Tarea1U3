@@ -1,8 +1,7 @@
 # Proyecto Final: E-Commerce Seguro con Flujo Distribuido
 
-**Nombre del estudiante:** [Tu Nombre Completo Aquí]  
-**Asignatura:** Aplicaciones Distribuidas / Arquitectura de Software  
-
+**Nombre del estudiante:** Miguel Molina
+**Asignatura:** Aplicaciones Distribuidas 
 ---
 
 ## 1. Descripción de la Solución
@@ -150,5 +149,3 @@ El sistema es dinámico y blinda las rutas dependiendo del nivel de acceso:
 
 ---
 
-## 11. Colección de Postman
-[Enlace a tu colección de Postman, si aplica]
